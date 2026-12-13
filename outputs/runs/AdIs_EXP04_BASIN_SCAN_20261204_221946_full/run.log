@@ -1,0 +1,13 @@
+# P1_EXP04_BASIN_SCAN_20261204_221946_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  [4.1] Basin scan across kappa (alpha_self=0, mu=0.1, n_starts=300):
+    P5         (N_MM=3, 63.54s): mm_frac=[1. 1. 1. 1. 1.], distinct=[3, 3, 3, 3, 3], conv_min=1.000
+    C5         (N_MM=5, 102.64s): mm_frac=[1. 1. 1. 1. 1.], distinct=[5, 5, 5, 5, 5], conv_min=1.000
+    C6         (N_MM=5, 104.74s): mm_frac=[1. 1. 1. 1. 1.], distinct=[5, 5, 5, 5, 5], conv_min=1.000
+    AsymTree6  (N_MM=5, 67.98s): mm_frac=[1. 1. 1. 1. 1.], distinct=[5, 5, 5, 5, 5], conv_min=1.000
+    Loopy6     (N_MM=9, 137.75s): mm_frac=[1.    1.    1.    0.467 0.317], distinct=[9, 9, 9, 9, 9], conv_min=1.000
+  [4.2] C6 basin capture vs mu (mu_mm=0.178, mu_bridge=0.676):
+    mu=0.05: PM= 88.3%, nonPM_MM=  0.7%, other= 11.0%, conv=100.0%
+    mu=0.12: PM= 98.3%, nonPM_MM=  0.0%, other=  1.7%, conv=100.0%
+    mu=0.28: PM= 32.7%, nonPM_MM=  0.0%, other= 67.3%, conv=100.0%
+    mu=0.52: PM=  0.3%, nonPM_MM=  0.0%, other= 99.7%, conv=100.0%
+    mu=0.90: PM=  0.0%, nonPM_MM=  0.0%, other=100.0%, conv=100.0%

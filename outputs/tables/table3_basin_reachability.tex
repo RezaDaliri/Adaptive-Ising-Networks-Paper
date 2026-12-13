@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Illustrative maximal-matching capture percentages across $n=300$ strictly positive initial weights ($\alpha_{\rm self}=0, \mu=0.1$), partitioned across three fixed ensembles (Uniform $[0.05,1.2]$, Log-uniform $[0.01,1.5]$, and Near-homogeneous $0.5\times\mathrm{Uniform}[0.85,1.15]$). For P5, C5, C6, and AsymTree6, all three ensembles individually reach $100.0\%$ capture at every $\kappa$; for Loopy6, ensemble-specific shares are shown explicitly in place of pooled confidence margins. The rightmost column reports the minimum ODE solver convergence rate across $\kappa$.}
+\label{tab:basins}
+\begin{tabular}{lcccccc}
+\toprule
+Graph & $\kappa=0.10$ & $\kappa=0.25$ & $\kappa=0.50$ & $\kappa=0.75$ & $\kappa=1.00$ & Min Solver Conv. \\
+\midrule
+P5 & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ \\
+C5 & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ \\
+C6 & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ \\
+AsymTree6 & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ & $100.0\%$ \\
+Loopy6 & $100.0\%$ & $100.0\%$ & $100.0\%$ & $46.7\%$ & $31.7\%$ & $100.0\%$ \\
+\quad Loopy6 [Uniform, $n=100$] & $100.0\%$ & $100.0\%$ & $100.0\%$ & $54.0\%$ & $30.0\%$ & -- \\
+\quad Loopy6 [Log-unif., $n=100$] & $100.0\%$ & $100.0\%$ & $100.0\%$ & $86.0\%$ & $65.0\%$ & -- \\
+\quad Loopy6 [Near-homog., $n=100$] & $100.0\%$ & $100.0\%$ & $100.0\%$ & $0.0\%$ & $0.0\%$ & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

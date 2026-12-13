@@ -1,0 +1,9 @@
+# P1_EXP02_CAVITY_SELECTION_20261204_221940_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  Star trap (alpha=0, kap<=0.5): min(lam_perp)=+0.258467 (>0)
+  K=5 kap=0.0: sym_conv=True, perp_blew=True
+  K=5 kap=0.2: sym_conv=True, perp_n_act=1
+  K=5 kap=1.0, alp=2.5: lam_perp=-0.1067, perp_spread=1.58e-06
+  Lambert-W0 max err (gamma<=0.01): naive=7.567e-01, 1st=4.013e-03, 2nd=2.211e-05
+  P4 bridge: trap max=-1.7461 (<0), rescue mu_bridge=0.6764, |ana-del|=3.33e-16
+  Tree(25) matching selection (gamma=4, kap=1, mu=0): kmax=[1, 1, 1, 1, 1, 1, 2, 2, 2, 2], branch%=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 16.0, 20.0, 24.0, 24.0], conv=10/10, KKT=10/10, BF_gap=9/10
+  3-seed check: kmax(alp=0.5)=[1, 1, 1], kmax(alp=3.5)=[2, 2, 2], L_red(0)->L_red(100)=0.0269->-0.0158

@@ -1,0 +1,25 @@
+{
+  "run_id": "P1_EXP07_ADIABATIC_GAPS_20261204_223053_full",
+  "exp_id": "EXP07_ADIABATIC_GAPS",
+  "tag": "full",
+  "timestamp": "20261204_223053",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 0.5224,
+  "params": {
+    "mode": "full",
+    "n_w": 22
+  },
+  "artifacts": {
+    "data.npz": "46fea6a8e5b3858cbb712d9514b7b5c201c5250bbe06abcb87fe5ae9b3cf947f",
+    "run.log": "5d5eecb06e2382d47b1040b2b831da4844585b4ebe09823fb5aa9489a7ad56b1"
+  }
+}

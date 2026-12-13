@@ -1,0 +1,5 @@
+# P1_EXP07_ADIABATIC_GAPS_20261204_223053_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  P4 2-dimer: max|Delta_inv-2|=1.33e-15, Delta_even(w=2.4)=3.27e-02
+  C6 3-dimer: max|Delta_inv-2|=2.22e-15, Delta_even(w=2.4)=3.27e-02
+  C6 inhomog [0.4,1.2,2.0]: Delta_inv=2.000000000000, Delta_even=2.0232e-01
+  Stars K=[1, 2, 3, 4, 5, 6]: min(Delta_even)=1.000004 (>=1), max(Delta_odd/bnd)=0.3306

@@ -1,0 +1,34 @@
+# AdIs_EXP10_SENSITIVITY_EXT_20261209_172409_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  [10.1a] Exponent sensitivity -alpha_self * W_e^p (C6, kappa=0.8, alpha=1.2; p=1 uses alpha=0.5):
+    p=1.0 (alp=0.5, kap=0.8): mu_mm=0.4420, mu_bridge=inf, stable_MM=[5, 2, 2]
+    p=1.5 (alp=1.2, kap=0.8): mu_mm=0.1005, mu_bridge=0.4890, stable_MM=[5, 2, 0]
+    p=2.0 (alp=1.2, kap=0.8): mu_mm=0.1784, mu_bridge=0.6764, stable_MM=[5, 2, 0]
+    p=3.0 (alp=1.2, kap=0.8): mu_mm=0.2649, mu_bridge=0.8130, stable_MM=[5, 2, 0]
+    p=1.0 (alp=0.5, kap=1.0): mu_mm=0.2564, mu_bridge=3.6673, stable_MM=[5, 2, 0]
+  [10.1a-trap] kappa=0.2, alpha_self=0.3: p=2 mu_mm=inf (eternal), p=3 mu_mm=1.7876, mu_bridge=9.1713 (finite!)
+  [10.1b] Non-quadratic field load |h_i|^q (C6 at mu=0.1, P4 interior Z-matrix check):
+    q=1.0: C6 stable MM=5/5, P4 max off-diag J_ef=+0.0000e+00
+    q=1.5: C6 stable MM=5/5, P4 max off-diag J_ef=+0.0000e+00
+    q=2.0: C6 stable MM=5/5, P4 max off-diag J_ef=+0.0000e+00
+    q=3.0: C6 stable MM=5/5, P4 max off-diag J_ef=+0.0000e+00
+  [10.2a] Thm 17 Dobrushin PDMP on C4+chord (alpha_self=12.0, sweep n=240, CT-RK2 n=120):
+    eta=0.040: sweep RMS_sup=0.0539, std=0.0292, mean_err=0.0061+/-0.0019 | CT-RK2 RMS_sup=0.0489, std=0.0273, mean_err=0.0065+/-0.0026
+    eta=0.020: sweep RMS_sup=0.0392, std=0.0207, mean_err=0.0031+/-0.0014 | CT-RK2 RMS_sup=0.0364, std=0.0197, mean_err=0.0044+/-0.0018
+    eta=0.010: sweep RMS_sup=0.0281, std=0.0150, mean_err=0.0026+/-0.0009 | CT-RK2 RMS_sup=0.0262, std=0.0140, mean_err=0.0038+/-0.0012
+    eta=0.005: sweep RMS_sup=0.0203, std=0.0105, mean_err=0.0026+/-0.0007 | CT-RK2 RMS_sup=0.0189, std=0.0101, mean_err=0.0023+/-0.0009
+  [10.2b] Thm 17 Dobrushin N-independence on cycles C_N (eta=0.02, alpha_self=6.0, n=80):
+    C_ 6: RMS_sup=0.0585, std=0.0322, per-edge mean_err=0.0040
+    C_12: RMS_sup=0.0584, std=0.0322, per-edge mean_err=0.0039
+    C_24: RMS_sup=0.0599, std=0.0328, per-edge mean_err=0.0040
+  [10.3a] Prop 8 off-face epsilon-neighborhood outer-dimer Duhamel test on P4 (eta=0.01):
+    eps=0.00: max(err/bnd)=0.9986, end_err=0.00140 <= pert_bnd=0.00176
+    eps=0.01: max(err/bnd)=0.9966, end_err=0.00140 <= pert_bnd=0.00676
+    eps=0.05: max(err/bnd)=0.9890, end_err=0.00141 <= pert_bnd=0.02677
+    eps=0.10: max(err/bnd)=0.9799, end_err=0.00144 <= pert_bnd=0.05178
+  [10.3b] Prop 9 K2 boundary transition (mu=0.2, eta_c=0.4167, y*=0.9752):
+    eta=0.05 (< eta_c): P(W<0.05y*)=0.0000, E[W]=0.9689
+    eta=0.20 (< eta_c): P(W<0.05y*)=0.0000, E[W]=0.9514
+    eta=0.60 (> eta_c): P(W<0.05y*)=0.0188, E[W]=0.8924
+    eta=1.20 (> eta_c): P(W<0.05y*)=0.0997, E[W]=0.7992
+    mu=0.0, eta=0.8 (y*(0)=0.8224, tau=400): E[W]=0.2401, P(W<0.05y*)=0.6500 (null-recurrent collapse)
+  Completed Exp 10 in 215.86 s

@@ -1,0 +1,28 @@
+{
+  "run_id": "P1_EXP05_PADOVAN_SCALING_20261204_223002_full",
+  "exp_id": "EXP05_PADOVAN_SCALING",
+  "tag": "full",
+  "timestamp": "20261204_223002",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 0.0767,
+  "params": {
+    "mode": "full",
+    "n_enum_max": 22,
+    "n_asymp_max": 30,
+    "r": 1.3247179572447454,
+    "C": 0.7221244183031126
+  },
+  "artifacts": {
+    "data.npz": "4eb739c24850c37142dada9c425d18fdff9ff213ae795b121db6cfad579ffeb7",
+    "run.log": "1b103fbecc0b483a2927f60ea3462430ef6b3c0c5055200cc433ea084d37a4cf"
+  }
+}

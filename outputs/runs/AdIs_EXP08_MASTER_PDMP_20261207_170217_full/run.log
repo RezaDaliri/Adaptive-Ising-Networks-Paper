@@ -1,0 +1,23 @@
+# P1_EXP08_MASTER_PDMP_20261207_170217_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  [8.1a] C6 matching face (G_M sym): gamma_min_inv=1.938, max(sqrt_chi2/bnd)[t>0]=0.7954, max(dimer_err/duhamel)[t>0]=0.9980, max|inact_corr|=2.78e-17
+  [8.1b] P4 G_M-broken neg control: sqrt_chi2(end)=0.0368 > inv_bnd(end)=0.0045, max(dimer_err/duhamel)[t>0]=0.9992, dimer_err(end)=0.0010 <= duhamel=0.0010
+  [8.1c] Ordered Star K=4: gamma_min_even=0.893, max(sqrt_chi2/bnd)[t>0]=0.5888
+  [8.1d] Dobrushin C4+chord (Z2-odd q0): delta_Dob=0.641, max(edge_err/dob_bnd)=0.1387
+  [8.2] PDMP C6 face (n=240) eta=0.040: sup_rms=0.1741, max_mean_err=0.0146+/-0.0015, tail_bias=0.0056+/-0.0022, fluc_std=0.0840
+  [8.2] PDMP C6 face (n=240) eta=0.020: sup_rms=0.1262, max_mean_err=0.0067+/-0.0022, tail_bias=0.0018+/-0.0015, fluc_std=0.0571
+  [8.2] PDMP C6 face (n=240) eta=0.010: sup_rms=0.0897, max_mean_err=0.0044+/-0.0016, tail_bias=0.0001+/-0.0011, fluc_std=0.0398
+  [8.2] PDMP C6 face (n=240) eta=0.005: sup_rms=0.0653, max_mean_err=0.0029+/-0.0012, tail_bias=0.0008+/-0.0008, fluc_std=0.0296
+  [8.2-CT] Gillespie PDMP C6 (n=240) eta=0.040: sup_rms=0.1527, max_mean_err=0.0121+/-0.0027, tail_bias=0.0033+/-0.0019, fluc_std=0.0736
+  [8.2-CT] Gillespie PDMP C6 (n=240) eta=0.020: sup_rms=0.1145, max_mean_err=0.0080+/-0.0019, tail_bias=0.0034+/-0.0013, fluc_std=0.0530
+  [8.2-CT] Gillespie PDMP C6 (n=240) eta=0.010: sup_rms=0.0839, max_mean_err=0.0053+/-0.0014, tail_bias=0.0014+/-0.0009, fluc_std=0.0374
+  [8.2-CT] Gillespie PDMP C6 (n=240) eta=0.005: sup_rms=0.0600, max_mean_err=0.0027+/-0.0009, tail_bias=0.0004+/-0.0006, fluc_std=0.0266
+  [8.3] N-independence P_4 (2 dimers, eta=0.02): mean_err=0.0147+/-0.0025, fluc_std=0.0578
+  [8.3-CT] Gillespie N-indep P_4 (2 dimers, eta=0.02): mean_err=0.0097+/-0.0038, fluc_std=0.0530
+  [8.3] N-independence P_8 (4 dimers, eta=0.02): mean_err=0.0125+/-0.0016, fluc_std=0.0584
+  [8.3-CT] Gillespie N-indep P_8 (4 dimers, eta=0.02): mean_err=0.0126+/-0.0025, fluc_std=0.0518
+  [8.3] N-independence P_16 (8 dimers, eta=0.02): mean_err=0.0133+/-0.0010, fluc_std=0.0595
+  [8.3-CT] Gillespie N-indep P_16 (8 dimers, eta=0.02): mean_err=0.0085+/-0.0023, fluc_std=0.0522
+  [8.3] N-independence P_32 (16 dimers, eta=0.02): mean_err=0.0116+/-0.0007, fluc_std=0.0607
+  [8.3-CT] Gillespie N-indep P_32 (16 dimers, eta=0.02): mean_err=0.0073+/-0.0014, fluc_std=0.0528
+  [8.4] PDMP P4 interior tail diff = 0.0090
+  [8.4] PDMP C6 non-PM stability (mu_mm=0.178): mu=0.08->n_act=2, mu=0.35->n_act=6

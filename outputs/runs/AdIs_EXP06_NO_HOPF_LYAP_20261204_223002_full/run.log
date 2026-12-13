@@ -1,0 +1,8 @@
+# P1_EXP06_NO_HOPF_LYAP_20261204_223002_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  kappa=1 trees (200): max sym_err=1.07e-14, max|Im|=0.00e+00
+  Path forests (200): max|Im|=0.00e+00
+  Cayley T(3,2,4): spec_err=5.77e-15, max|Im|=0.00e+00
+  Star equilibria (80): max|Im|=7.76e-18, max distinct w=1
+  Cycle balance S3: kap=0 -> 0.0225, kap=1 -> 0.00e+00
+  Loopy controls (60): conv=60/60, complex_randW=2/60, complex_eq=0/60, sustained_osc=0
+  Path L_path (P8, kap=0): L(0)=-0.4074 -> L(end)=-0.5871, max(dL)=-8.55e-14, rate_rel_err=4.30e-06

@@ -1,0 +1,29 @@
+{
+  "run_id": "P1_EXP03_MATCHING_CATALOG_20261204_221945_full",
+  "exp_id": "EXP03_MATCHING_CATALOG",
+  "tag": "full",
+  "timestamp": "20261204_221945",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 1.8602,
+  "params": {
+    "mode": "full",
+    "gamma": 1.0,
+    "kappa": 0.8,
+    "alpha_self": 1.2,
+    "mu_mm": 0.17836956708884744,
+    "mu_bridge": 0.6763899161094098
+  },
+  "artifacts": {
+    "data.npz": "f69ad6c02d891d4c5558a7ee1aefd87cfe82bfd064976b90c694e3875ae535e5",
+    "run.log": "9644277247cd34bbd0835aa98279680f43fc699e0d3f4653d77b05a2178361ca"
+  }
+}

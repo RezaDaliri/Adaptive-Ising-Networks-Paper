@@ -1,0 +1,20 @@
+# P1_EXP03_MATCHING_CATALOG_20261204_221945_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  P4       (N=4, M=3, delta=1): N_MM= 2 | stable MMs at (mu1, mu2, mu3) = (2, 1, 0)
+  P5       (N=5, M=4, delta=1): N_MM= 3 | stable MMs at (mu1, mu2, mu3) = (3, 0, 0)
+  P6       (N=6, M=5, delta=1): N_MM= 4 | stable MMs at (mu1, mu2, mu3) = (4, 1, 0)
+  P7       (N=7, M=6, delta=1): N_MM= 5 | stable MMs at (mu1, mu2, mu3) = (5, 0, 0)
+  P8       (N=8, M=7, delta=1): N_MM= 7 | stable MMs at (mu1, mu2, mu3) = (7, 1, 0)
+  C4       (N=4, M=4, delta=2): N_MM= 2 | stable MMs at (mu1, mu2, mu3) = (2, 2, 0)
+  C5       (N=5, M=5, delta=2): N_MM= 5 | stable MMs at (mu1, mu2, mu3) = (5, 0, 0)
+  C6       (N=6, M=6, delta=2): N_MM= 5 | stable MMs at (mu1, mu2, mu3) = (5, 2, 0)
+  C7       (N=7, M=7, delta=2): N_MM= 7 | stable MMs at (mu1, mu2, mu3) = (7, 0, 0)
+  Tree7    (N=7, M=6, delta=1): N_MM= 5 | stable MMs at (mu1, mu2, mu3) = (5, 0, 0)
+  Tree8    (N=8, M=7, delta=1): N_MM= 5 | stable MMs at (mu1, mu2, mu3) = (5, 1, 0)
+  TriTail  (N=4, M=4, delta=1): N_MM= 3 | stable MMs at (mu1, mu2, mu3) = (3, 1, 0)
+  C4Chord  (N=4, M=5, delta=2): N_MM= 3 | stable MMs at (mu1, mu2, mu3) = (3, 2, 0)
+  K4       (N=4, M=6, delta=3): N_MM= 3 | stable MMs at (mu1, mu2, mu3) = (3, 3, 0)
+  C4+K1    (N=5, M=4, delta=0): N_MM= 2 | stable MMs at (mu1, mu2, mu3) = (2, 2, 0)
+  K2+2K1   (N=4, M=1, delta=0): N_MM= 1 | stable MMs at (mu1, mu2, mu3) = (1, 1, 1)
+  Total exact Theorem A/B/C checks: 462, mismatches=0
+  Eternal trap (alpha=0, kap=0.5, mu in {0.5,1.5}): checks=86, mismatches=0
+  C12 (N=12, N_MM=29) 2^r verification: max|g_act|=5.55e-17

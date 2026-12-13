@@ -1,0 +1,24 @@
+{
+  "run_id": "P1_EXP01_EXACT_NONGRAD_20261207_170211_full",
+  "exp_id": "EXP01_EXACT_NONGRAD",
+  "tag": "full",
+  "timestamp": "20261207_170211",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 5.8976,
+  "params": {
+    "mode": "full"
+  },
+  "artifacts": {
+    "data.npz": "5dfd4e688af5a03b89e2fecb190329ad6bde48de86306ef1df115463a1915f02",
+    "run.log": "3919b63dddaccc3cec37dc95bf81df4f9335dc302bfe452f9f44c1259676845f"
+  }
+}

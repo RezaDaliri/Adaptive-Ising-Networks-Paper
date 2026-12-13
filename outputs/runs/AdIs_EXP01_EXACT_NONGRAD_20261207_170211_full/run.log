@@ -1,0 +1,5 @@
+# P1_EXP01_EXACT_NONGRAD_20261207_170211_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  Cross-check errs: tree=1.67e-15, loopy=5.55e-16, iso=5.55e-17, Jac=1.10e-09, dec=5.33e-15
+  C3 asymmetry: D_asym(kap=0)=0.085000, D_asym(kap=1)=0.027196, k*_12=0.96422, min_cont||curl_F||_inf=0.005275 (at kap=0.73552), min|F_02-F_20|=0.000000
+  C3 S_uniq/S_stab: W_cap=0.3801, min_eig(S_R)=+3.2886, max_eig(S_stab)=-0.7705, KKT=True
+  Interval cert: certified=True, min_qpp_m1_L=1.6938, min_comb_L=1.9682, min_qpp_m1_R=0.8327

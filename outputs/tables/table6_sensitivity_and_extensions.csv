@@ -1,0 +1,26 @@
+System / Experiment,Metric,Observed Value,Conclusion
+"Exponent p=1.0 (C6, kap=0.8, alp=0.5)",mu_mm / mu_bridge,0.4420 / inf,"Stable MM=[5, 2, 2]"
+"Exponent p=1.5 (C6, kap=0.8, alp=1.2)",mu_mm / mu_bridge,0.1005 / 0.4890,"Stable MM=[5, 2, 0]"
+"Exponent p=2.0 (C6, kap=0.8, alp=1.2)",mu_mm / mu_bridge,0.1784 / 0.6764,"Stable MM=[5, 2, 0]"
+"Exponent p=3.0 (C6, kap=0.8, alp=1.2)",mu_mm / mu_bridge,0.2649 / 0.8130,"Stable MM=[5, 2, 0]"
+"Trap breakdown (kap=0.2, alp=0.3)",mu_mm(p=2) / mu_mm(p=3),inf / 1.7876,p>2 destroys eternal trap
+Field load |h_i|^q (q=1.0),C6 MM / P4 max off-diag J,5/5 / +0.00e+00,C6 MMs persist; Z-matrix
+Field load |h_i|^q (q=1.5),C6 MM / P4 max off-diag J,5/5 / +0.00e+00,C6 MMs persist; Z-matrix
+Field load |h_i|^q (q=2.0),C6 MM / P4 max off-diag J,5/5 / +0.00e+00,C6 MMs persist; Z-matrix
+Field load |h_i|^q (q=3.0),C6 MM / P4 max off-diag J,5/5 / +0.00e+00,C6 MMs persist; Z-matrix
+Thm 17 Dobrushin C4+chord (eta=0.040),sweep RMS / std / mean_err (CT mean_err),0.0539 / 0.0292 / 0.0061 (0.0065),O(sqrt(eta)) / O(eta)
+Thm 17 Dobrushin C4+chord (eta=0.020),sweep RMS / std / mean_err (CT mean_err),0.0392 / 0.0207 / 0.0031 (0.0044),O(sqrt(eta)) / O(eta)
+Thm 17 Dobrushin C4+chord (eta=0.010),sweep RMS / std / mean_err (CT mean_err),0.0281 / 0.0150 / 0.0026 (0.0038),O(sqrt(eta)) / O(eta)
+Thm 17 Dobrushin C4+chord (eta=0.005),sweep RMS / std / mean_err (CT mean_err),0.0203 / 0.0105 / 0.0026 (0.0023),O(sqrt(eta)) / O(eta)
+Thm 17 Dobrushin C_6 (eta=0.02),RMS_sup / std / per-edge mean_err,0.0585 / 0.0322 / 0.0040,N-independent (bounded deg)
+Thm 17 Dobrushin C_12 (eta=0.02),RMS_sup / std / per-edge mean_err,0.0584 / 0.0322 / 0.0039,N-independent (bounded deg)
+Thm 17 Dobrushin C_24 (eta=0.02),RMS_sup / std / per-edge mean_err,0.0599 / 0.0328 / 0.0040,N-independent (bounded deg)
+Prop 8 off-face P4 (eps=0.00),max(err/bnd) / end_err <= bnd,0.9986 / 0.00140 <= 0.00176,Ratio <= 1
+Prop 8 off-face P4 (eps=0.01),max(err/bnd) / end_err <= bnd,0.9966 / 0.00140 <= 0.00676,Ratio <= 1
+Prop 8 off-face P4 (eps=0.05),max(err/bnd) / end_err <= bnd,0.9890 / 0.00141 <= 0.02677,Ratio <= 1
+Prop 8 off-face P4 (eps=0.10),max(err/bnd) / end_err <= bnd,0.9799 / 0.00144 <= 0.05178,Ratio <= 1
+"Prop 9 K2 (mu=0.2, eta=0.05 < eta_c=0.4167)",P(W<0.05y*) / E[W],0.00% / 0.9689,Concentrated
+"Prop 9 K2 (mu=0.2, eta=0.20 < eta_c=0.4167)",P(W<0.05y*) / E[W],0.00% / 0.9514,Concentrated
+"Prop 9 K2 (mu=0.2, eta=0.60 > eta_c=0.4167)",P(W<0.05y*) / E[W],1.88% / 0.8924,Power-law near 0
+"Prop 9 K2 (mu=0.2, eta=1.20 > eta_c=0.4167)",P(W<0.05y*) / E[W],9.97% / 0.7992,Power-law near 0
+"Prop 9 K2 (mu=0.0, eta=0.8)",E[W_end] / P(W<0.05y*),0.2401 / 65.00%,Null-recurrent collapse

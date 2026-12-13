@@ -1,0 +1,41 @@
+{
+  "run_id": "P1_EXP09_ATLAS_TYPICALITY_20261209_135858_full",
+  "exp_id": "EXP09_ATLAS_TYPICALITY",
+  "tag": "full",
+  "timestamp": "20261209_135858",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 2302.2999,
+  "params": {
+    "mode": "full",
+    "max_N_kkt": 7,
+    "max_N_basin": 6,
+    "n_starts_atlas": 36,
+    "path_ns": [
+      10,
+      20,
+      50,
+      100,
+      150,
+      200
+    ],
+    "tree_Ns": [
+      50,
+      100
+    ],
+    "n_starts_tree": 120,
+    "n_pdmp": 120
+  },
+  "artifacts": {
+    "data.npz": "a14e22669e1311c998bb2c025546458cbf18d1ee8c02a1a76d8362ed97d8b64a",
+    "run.log": "7a25bce950bb5e9783d285927aa86a1c4d536c00b3d4d43b5a807d71abc1a6ed"
+  }
+}

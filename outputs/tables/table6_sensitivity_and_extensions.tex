@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering
+\caption{Plasticity-law sensitivity ($p$ and $q$ variations), Theorem 17 Dobrushin coupled PDMP-to-ODE averaging in the loopy interior ($C_4$+chord and $C_N$ up to $N=24$), Proposition 8 off-face $\epsilon$-neighborhood outer-dimer Duhamel tracking, and Proposition 9 $K_2$ stationary transition across $\eta_c(\mu)=2\mu/(1-\mu^2)$ and $\mu=0$ collapse.}
+\label{tab:sensitivity_extensions}
+\begin{tabular}{llcc}
+\toprule
+System / Experiment & Metric & Observed Value & Conclusion \\
+\midrule
+Exponent $p=1.0$ ($C_6$, $\kappa=0.8$, $\alpha_{\rm self}=0.5$) & $\mu_{\rm mm}$ / $\mu_{\rm bridge}$ & $0.4420$ / $\infty$ & Stable MM $= [5, 2, 2]$ \\
+Exponent $p=1.5$ ($C_6$, $\kappa=0.8$, $\alpha_{\rm self}=1.2$) & $\mu_{\rm mm}$ / $\mu_{\rm bridge}$ & $0.1005$ / $0.4890$ & Stable MM $= [5, 2, 0]$ \\
+Exponent $p=2.0$ ($C_6$, $\kappa=0.8$, $\alpha_{\rm self}=1.2$) & $\mu_{\rm mm}$ / $\mu_{\rm bridge}$ & $0.1784$ / $0.6764$ & Stable MM $= [5, 2, 0]$ \\
+Exponent $p=3.0$ ($C_6$, $\kappa=0.8$, $\alpha_{\rm self}=1.2$) & $\mu_{\rm mm}$ / $\mu_{\rm bridge}$ & $0.2649$ / $0.8130$ & Stable MM $= [5, 2, 0]$ \\
+Trap check ($\kappa=0.2$, $\alpha_{\rm self}=0.3$) & $\mu_{\rm mm}^{(2)}$ / $\mu_{\rm mm}^{(3)}$ & $\infty$ / $1.7876$ & $p>2$ eliminates eternal trap \\
+Field load $|h_i|^q$ ($q=1.0$) & $C_6$ MM / $P_4$ $\max_{e\neq f}J_{ef}$ & $5/5$ / $+0.00e+00$ & $C_6$ MMs persist; $J_{ef}\le 0$ \\
+Field load $|h_i|^q$ ($q=1.5$) & $C_6$ MM / $P_4$ $\max_{e\neq f}J_{ef}$ & $5/5$ / $+0.00e+00$ & $C_6$ MMs persist; $J_{ef}\le 0$ \\
+Field load $|h_i|^q$ ($q=2.0$) & $C_6$ MM / $P_4$ $\max_{e\neq f}J_{ef}$ & $5/5$ / $+0.00e+00$ & $C_6$ MMs persist; $J_{ef}\le 0$ \\
+Field load $|h_i|^q$ ($q=3.0$) & $C_6$ MM / $P_4$ $\max_{e\neq f}J_{ef}$ & $5/5$ / $+0.00e+00$ & $C_6$ MMs persist; $J_{ef}\le 0$ \\
+Thm 17 Dobrushin $C_4$+chord ($\eta=0.040$) & sweep $\mathrm{RMS}_{\sup}$ / std / err (CT err) & $0.0539$ / $0.0292$ / $0.0061$ ($0.0065$) & $O(\sqrt{\eta})$ / $O(\eta)$ \\
+Thm 17 Dobrushin $C_4$+chord ($\eta=0.020$) & sweep $\mathrm{RMS}_{\sup}$ / std / err (CT err) & $0.0392$ / $0.0207$ / $0.0031$ ($0.0044$) & $O(\sqrt{\eta})$ / $O(\eta)$ \\
+Thm 17 Dobrushin $C_4$+chord ($\eta=0.010$) & sweep $\mathrm{RMS}_{\sup}$ / std / err (CT err) & $0.0281$ / $0.0150$ / $0.0026$ ($0.0038$) & $O(\sqrt{\eta})$ / $O(\eta)$ \\
+Thm 17 Dobrushin $C_4$+chord ($\eta=0.005$) & sweep $\mathrm{RMS}_{\sup}$ / std / err (CT err) & $0.0203$ / $0.0105$ / $0.0026$ ($0.0023$) & $O(\sqrt{\eta})$ / $O(\eta)$ \\
+Thm 17 Dobrushin $C_{6}$ ($\eta=0.02$) & $\mathrm{RMS}_{\sup}$ / std / edge err & $0.0585$ / $0.0322$ / $0.0040$ & $N$-independent \\
+Thm 17 Dobrushin $C_{12}$ ($\eta=0.02$) & $\mathrm{RMS}_{\sup}$ / std / edge err & $0.0584$ / $0.0322$ / $0.0039$ & $N$-independent \\
+Thm 17 Dobrushin $C_{24}$ ($\eta=0.02$) & $\mathrm{RMS}_{\sup}$ / std / edge err & $0.0599$ / $0.0328$ / $0.0040$ & $N$-independent \\
+Prop 8 off-face $P_4$ ($\epsilon=0.00$) & $\max(\mathrm{err}/\mathrm{bnd})$ / end & $0.9986$ ($0.00140\le0.00176$) & $\le 1$ \\
+Prop 8 off-face $P_4$ ($\epsilon=0.01$) & $\max(\mathrm{err}/\mathrm{bnd})$ / end & $0.9966$ ($0.00140\le0.00676$) & $\le 1$ \\
+Prop 8 off-face $P_4$ ($\epsilon=0.05$) & $\max(\mathrm{err}/\mathrm{bnd})$ / end & $0.9890$ ($0.00141\le0.02677$) & $\le 1$ \\
+Prop 8 off-face $P_4$ ($\epsilon=0.10$) & $\max(\mathrm{err}/\mathrm{bnd})$ / end & $0.9799$ ($0.00144\le0.05178$) & $\le 1$ \\
+Prop 9 $K_2$ ($\mu=0.2, \eta=0.05 < \eta_c$) & $P(W<0.05y^*)$ / $\mathbb{E}[W]$ & $0.00\%$ / $0.9689$ & Concentrated \\
+Prop 9 $K_2$ ($\mu=0.2, \eta=0.20 < \eta_c$) & $P(W<0.05y^*)$ / $\mathbb{E}[W]$ & $0.00\%$ / $0.9514$ & Concentrated \\
+Prop 9 $K_2$ ($\mu=0.2, \eta=0.60 > \eta_c$) & $P(W<0.05y^*)$ / $\mathbb{E}[W]$ & $1.88\%$ / $0.8924$ & Near-0 tail \\
+Prop 9 $K_2$ ($\mu=0.2, \eta=1.20 > \eta_c$) & $P(W<0.05y^*)$ / $\mathbb{E}[W]$ & $9.97\%$ / $0.7992$ & Near-0 tail \\
+Prop 9 $K_2$ ($\mu=0.0, \eta=0.8$) & $\mathbb{E}[W_{\rm end}]$ / $P(W<0.05y^*)$ & $0.2401$ / $65.00\%$ & Diffusive collapse \\
+\bottomrule
+\end{tabular}
+\end{table}

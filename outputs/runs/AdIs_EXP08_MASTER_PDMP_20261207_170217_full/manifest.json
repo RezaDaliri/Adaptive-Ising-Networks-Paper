@@ -1,0 +1,32 @@
+{
+  "run_id": "P1_EXP08_MASTER_PDMP_20261207_170217_full",
+  "exp_id": "EXP08_MASTER_PDMP",
+  "tag": "full",
+  "timestamp": "20261207_170217",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 228.017,
+  "params": {
+    "mode": "full",
+    "n_seeds_eta": 240,
+    "n_seeds_N": 80,
+    "N_list": [
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "artifacts": {
+    "data.npz": "abdf42bf0754f1bad1513f97225ebb143ac52337dbdfc61ace98c11899206a0b",
+    "run.log": "fb976f0fbeef1b28f2c62c4f67e04584e2cf2c8b16b3fb78ed899cada5238bee"
+  }
+}

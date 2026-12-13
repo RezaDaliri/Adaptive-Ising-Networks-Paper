@@ -1,0 +1,11 @@
+Experiment / System,Metric,Observed Value,Summary / Agreement
+"Connected Atlas KKT (2<=N<=7, 995 graphs)",Rescued / eternal checks,92833 / 17702,0 mismatches
+"Atlas Census [trap] (2<=N<=6, 142 graphs)",Mean MM share / pure-MM graphs,100.0% / 142/142,Cavity-trap dominance
+"Atlas Census [rescued] (2<=N<=6, 142 graphs)",Mean MM share / graphs with non-MM,27.6% / 138/142,Self-sat. competition
+Long Path P_200 [trap],"MM share / u_n (Flory=0.1353, Pad=0.1770)",100.0% / 0.1255 +/- 0.0020,"100% MM, near Flory"
+Long Path P_200 [rescued],MM share / u_n,0.0% / n/a (0% MM),Non-matching dominant
+Random Tree N=100 [trap],MM share / u_N,100.0% / 0.2507 +/- 0.0043,100% MM capture
+Random Tree N=100 [rescued],MM share / u_N,0.0% / n/a (0% MM),Branching dominant
+Paired ODE vs PDMP: C6 (mu=0.28),MM share (ODE / eta=0.005 / eta=0.020),26.7% / 25.0% / 50.0%,Class agree: 93.3% / 73.3%
+Paired ODE vs PDMP: Loopy6 (kappa=0.75),MM share (ODE / eta=0.005 / eta=0.020),50.0% / 75.0% / 92.5%,Class agree: 70.0% / 48.3%
+"Paired ODE vs PDMP: C6 (mu=0.12, eta=0.01)",MM share (ODE / eta=0.01),96.7% / 95.8%,Class agree: 97.5%

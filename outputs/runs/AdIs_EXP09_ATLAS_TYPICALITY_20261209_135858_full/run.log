@@ -1,0 +1,32 @@
+# P1_EXP09_ATLAS_TYPICALITY_20261209_135858_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  [9.1a] Connected Atlas (2<=N<=7, 995 graphs, sum N_MM=17702, has_PM=101) [142.9s]: rescued KKT=92833 (mismatches=0), eternal KKT=17702 (mismatches=0)
+  [9.1b] Census (2<=N<=6, 142 graphs, n_starts=36) [trap, 686.1s]: min_conv=100.0%, mean_MM_share=100.0%, pure_MM_graphs=142/142, graphs_with_nonmatch=0/142 (trees=0), mean_nonmatch_attr=0.00
+  [9.1b] Census (2<=N<=6, 142 graphs, n_starts=36) [rescued, 686.1s]: min_conv=91.7%, mean_MM_share=27.6%, pure_MM_graphs=4/142, graphs_with_nonmatch=138/142 (trees=10), mean_nonmatch_attr=5.58
+  [9.2-Path] [trap, 166.1s] P_n=[10, 20, 50, 100, 150, 200] (Flory=0.1353, Padovan=0.1770):
+    n= 10: conv=100.0%, MM=100.0%, u_n=0.1417+/-0.0087, ens=[0.135, 0.18, 0.11], distinct=12/120
+    n= 20: conv=100.0%, MM=100.0%, u_n=0.1325+/-0.0054, ens=[0.14, 0.1425, 0.115], distinct=79/120
+    n= 50: conv=100.0%, MM=100.0%, u_n=0.1230+/-0.0033, ens=[0.133, 0.135, 0.101], distinct=120/120
+    n=100: conv=100.0%, MM=100.0%, u_n=0.1283+/-0.0028, ens=[0.1385, 0.14, 0.1065], distinct=120/120
+    n=150: conv=100.0%, MM=100.0%, u_n=0.1247+/-0.0022, ens=[0.1277, 0.1407, 0.1057], distinct=120/120
+    n=200: conv=100.0%, MM=100.0%, u_n=0.1255+/-0.0020, ens=[0.1295, 0.1393, 0.1078], distinct=120/120
+  [9.2-Path] [rescued, 166.1s] P_n=[10, 20, 50, 100, 150, 200] (Flory=0.1353, Padovan=0.1770):
+    n= 10: conv=100.0%, MM= 71.7%, u_n=0.0000+/-0.0000, ens=[0.0, 0.0, 0.0], distinct=1/120
+    n= 20: conv=100.0%, MM= 45.8%, u_n=0.0018+/-0.0018, ens=[0.0, 0.02, 0.0], distinct=2/120
+    n= 50: conv= 99.2%, MM=  8.3%, u_n=0.0000+/-0.0000, ens=[0.0, nan, 0.0], distinct=1/120
+    n=100: conv= 98.3%, MM=  2.5%, u_n=0.0000+/-0.0000, ens=[nan, nan, 0.0], distinct=1/120
+    n=150: conv= 98.3%, MM=  0.0%, u_n=nan+/-nan, ens=[nan, nan, nan], distinct=0/120
+    n=200: conv=100.0%, MM=  0.0%, u_n=nan+/-nan, ens=[nan, nan, nan], distinct=0/120
+  [9.2-Tree] [trap] N= 50: conv=100.0%, MM=100.0%, u_N=0.2893+/-0.0044, distinct=119/120
+  [9.2-Tree] [trap] N=100: conv=100.0%, MM=100.0%, u_N=0.2507+/-0.0043, distinct=120/120
+  [9.2-Tree] [rescued] N= 50: conv=100.0%, MM=  0.0%, u_N=nan+/-nan, distinct=0/120
+  [9.2-Tree] [rescued] N=100: conv= 99.2%, MM=  0.0%, u_N=nan+/-nan, distinct=0/120
+  [9.3] C6_mu028 ODE (n=120): PM= 26.7%, MM= 26.7%, nonmatch= 73.3%
+        PDMP eta=0.020: PM= 50.0%, MM= 50.0%, nonmatch= 50.0% | class_agree= 73.3%, supp_agree= 66.7%, thresh_stable= 95.0% (gap: max_inact=3.86e-02, min_act=0.066)
+        PDMP eta=0.005: PM= 25.0%, MM= 25.0%, nonmatch= 75.0% | class_agree= 93.3%, supp_agree= 93.3%, thresh_stable=100.0% (gap: max_inact=1.29e-02, min_act=0.205)
+  [9.3] Loopy6_k075 ODE (n=120): PM= 25.8%, MM= 50.0%, nonmatch= 50.0%
+        PDMP eta=0.020: PM= 28.3%, MM= 92.5%, nonmatch=  2.5% | class_agree= 48.3%, supp_agree= 41.7%, thresh_stable= 99.2% (gap: max_inact=3.58e-02, min_act=0.226)
+        PDMP eta=0.005: PM= 25.8%, MM= 75.0%, nonmatch= 22.5% | class_agree= 70.0%, supp_agree= 50.8%, thresh_stable= 98.3% (gap: max_inact=3.96e-02, min_act=0.089)
+  [9.3] C6_mu012 ODE (n=120): PM= 96.7%, MM= 96.7%, nonmatch=  3.3%
+        PDMP eta=0.010: PM= 95.8%, MM= 95.8%, nonmatch=  4.2% | class_agree= 97.5%, supp_agree= 73.3%, thresh_stable= 99.2% (gap: max_inact=2.50e-02, min_act=0.361)
+  [9.3] Completed PDMP basin validation in 1307.2s
+  Completed Exp 09 in 2302.29 s

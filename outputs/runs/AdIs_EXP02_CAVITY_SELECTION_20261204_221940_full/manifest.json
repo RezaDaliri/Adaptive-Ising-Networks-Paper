@@ -1,0 +1,24 @@
+{
+  "run_id": "P1_EXP02_CAVITY_SELECTION_20261204_221940_full",
+  "exp_id": "EXP02_CAVITY_SELECTION",
+  "tag": "full",
+  "timestamp": "20261204_221940",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 4.6686,
+  "params": {
+    "mode": "full"
+  },
+  "artifacts": {
+    "data.npz": "a834814bd888a8afc68745addef6094f2b5464062ff2f3990bdb4ff307c06948",
+    "run.log": "dbcec73e6fa59a848caf3aeaa5063cd5fb22b47d8dfa87d900cc037cb3c65de8"
+  }
+}

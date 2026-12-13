@@ -1,0 +1,15 @@
+# AdIs_EXP04_BASIN_SCAN_20261209_171702_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  [4.1] Basin scan across kappa (alpha_self=0, mu=0.1, n_starts=300):
+    P5         (N_MM=3, 42.30s): mm_frac=[1. 1. 1. 1. 1.], distinct=[3, 3, 3, 3, 3], conv_min=1.000
+    C5         (N_MM=5, 71.47s): mm_frac=[1. 1. 1. 1. 1.], distinct=[5, 5, 5, 5, 5], conv_min=1.000
+    C6         (N_MM=5, 99.71s): mm_frac=[1. 1. 1. 1. 1.], distinct=[5, 5, 5, 5, 5], conv_min=1.000
+    AsymTree6  (N_MM=5, 57.43s): mm_frac=[1. 1. 1. 1. 1.], distinct=[5, 5, 5, 5, 5], conv_min=1.000
+    Loopy6     (N_MM=9, 88.28s): mm_frac=[1.    1.    1.    0.467 0.317], distinct=[9, 9, 9, 9, 9], conv_min=1.000
+      kap=0.75 by-ens ['Uniform[0.05,1.2]', 'Log-unif[0.01,1.5]', 'Near-homog[0.5]']: [54.0, 86.0, 0.0]%
+      kap=1.00 by-ens ['Uniform[0.05,1.2]', 'Log-unif[0.01,1.5]', 'Near-homog[0.5]']: [30.0, 65.0, 0.0]%
+  [4.2] C6 basin capture vs mu (mu_mm=0.1784, mu_bridge=0.6764):
+    mu=0.05: PM= 88.3% [96.0, 69.0, 100.0], nonPM_MM=  0.7%, other= 11.0%, conv=100.0%
+    mu=0.12: PM= 98.3% [98.0, 97.0, 100.0], nonPM_MM=  0.0%, other=  1.7%, conv=100.0%
+    mu=0.28: PM= 32.7% [17.0, 81.0, 0.0], nonPM_MM=  0.0%, other= 67.3%, conv=100.0%
+    mu=0.52: PM=  0.3% [0.0, 1.0, 0.0], nonPM_MM=  0.0%, other= 99.7%, conv=100.0%
+    mu=0.90: PM=  0.0% [0.0, 0.0, 0.0], nonPM_MM=  0.0%, other=100.0%, conv=100.0%

@@ -1,0 +1,27 @@
+{
+  "run_id": "P1_EXP06_NO_HOPF_LYAP_20261204_223002_full",
+  "exp_id": "EXP06_NO_HOPF_LYAP",
+  "tag": "full",
+  "timestamp": "20261204_223002",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 50.4675,
+  "params": {
+    "mode": "full",
+    "n_trees": 200,
+    "n_stars": 80,
+    "n_loopy": 60
+  },
+  "artifacts": {
+    "data.npz": "2e4b64746371090d01245d68bafb53b75d0e7f51da953a1933f100f7d36738a0",
+    "run.log": "5b352b3ad107bf67747e562632ff9123ed795ff210aef05697f3b913e317128c"
+  }
+}

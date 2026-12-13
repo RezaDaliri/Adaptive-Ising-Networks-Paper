@@ -1,0 +1,25 @@
+{
+  "run_id": "AdIs_TEST_THEORY_20261209_145826_verify",
+  "exp_id": "TEST_THEORY",
+  "tag": "verify",
+  "timestamp": "20261209_145826",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 0.0037,
+  "params": {
+    "suite": "CORE",
+    "n_tests": 7
+  },
+  "artifacts": {
+    "data.npz": "e35c63a7378aef96c5189e7d29851c714685e9b1e6c3201148ae64a5b98a2f7d",
+    "run.log": "2e729991fbbc452364094f936c7ae20e0d4f55f377075eeeb3f41ea665201d58"
+  }
+}

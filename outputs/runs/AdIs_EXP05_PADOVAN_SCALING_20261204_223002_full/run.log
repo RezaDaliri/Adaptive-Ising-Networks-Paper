@@ -1,0 +1,5 @@
+# P1_EXP05_PADOVAN_SCALING_20261204_223002_full | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3
+  Plastic constant r=1.324717957, prefactor C=0.722124
+  Exact enum matches Padovan up to n=22 (N_MM(P_22)=351)
+  N_MM(P_30)=3329 vs asymp=3329.01 (rel err=2.16e-06)
+  Contrast at n=30: N_MM(K_{1,29})=29 (linear)

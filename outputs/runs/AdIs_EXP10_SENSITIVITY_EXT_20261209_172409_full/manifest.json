@@ -1,0 +1,28 @@
+{
+  "run_id": "AdIs_EXP10_SENSITIVITY_EXT_20261209_172409_full",
+  "exp_id": "EXP10_SENSITIVITY_EXT",
+  "tag": "full",
+  "timestamp": "20261209_172409",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 215.8582,
+  "params": {
+    "mode": "full",
+    "n_pdmp_dob": 240,
+    "n_pdmp_ct": 120,
+    "n_pdmp_cn": 80,
+    "n_k2_runs": 80
+  },
+  "artifacts": {
+    "data.npz": "864bba3002b07c9894ea3a811701cea8ad11f3c536bd718df9a8e6a32096fff2",
+    "run.log": "09f9df81e629c9735a2f4e0cf90b4862222b91d4ac50c072e2dbaf87e3d2782b"
+  }
+}

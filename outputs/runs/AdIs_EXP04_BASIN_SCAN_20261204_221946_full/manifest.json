@@ -1,0 +1,25 @@
+{
+  "run_id": "P1_EXP04_BASIN_SCAN_20261204_221946_full",
+  "exp_id": "EXP04_BASIN_SCAN",
+  "tag": "full",
+  "timestamp": "20261204_221946",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "platform": "Linux-6.12.115+deb13.1-amd64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "libc_ver": "glibc-2.41",
+  "cpu_count": 4,
+  "omp_num_threads": "unset",
+  "openblas_num_threads": "unset",
+  "git_commit": "not_a_git_repo",
+  "elapsed_sec": 615.8931,
+  "params": {
+    "mode": "full",
+    "n_starts": 300
+  },
+  "artifacts": {
+    "data.npz": "6373a733ac8dc5453520c57139cf557101ff59090f3306f78636fd0df9dc70a2",
+    "run.log": "953eb4ce9820d0af54e17a110b3ecddb3f87f20f6b34ee59f3eaf3b0cb301a5e"
+  }
+}

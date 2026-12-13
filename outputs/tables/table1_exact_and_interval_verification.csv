@@ -1,0 +1,16 @@
+Verification Check,Observed Value,Threshold,Status
+Tree (N=10): max|g_brute - g_closed/coset|,1.67e-15,< 1e-13,PASS
+"Loopy (N=7, r_cyc=4): max|g_brute - g_coset|",5.55e-16,< 1e-13,PASS
+Disconnected C4+K1: max|g_brute - g_coset|,5.55e-17,< 1e-13,PASS
+Full-model Jacobian: max|J_an - J_FD|,1.10e-09,< 1e-8,PASS
+Boundary decoupling: max|spec/row err|,5.33e-15,< 1e-12,PASS
+C3 equilibrium: lambda_min(S_R) / max(S_stab),+3.289 / -0.771,> 0 / < 0,PASS
+"C3 non-gradient curl: min_{kappa in [0,1]} ||curl F||_inf",0.005275,> 0,PASS
+Star interval proof min[(Upsilon''-1)phi-(Upsilon'-w)],1.9682,> 0,CERTIFIED
+kappa=1 trees (200 samples): max||D^-1 J D - (D^-1 J D)^T||_max,1.07e-14,< 1e-12,PASS
+kappa=1 trees (200 samples): max|Im eig(J)|,0.00e+00,< 1e-12,PASS
+"Path forests (200 samples, all kappa): max|Im eig(J)|",0.00e+00,< 1e-12,PASS
+"Loopy controls (60 runs, tau<=2000): sustained osc.",0,0,PASS
+Path P8 (kappa=0): monotonicity max(Delta L_path),-8.55e-14,<= 0,PASS
+Path P8 (kappa=0): dissipation rate rel err,4.30e-06,< 1e-3,PASS
+C12 (r_cyc=1) MM check: max|g_act|,5.55e-17,< 1e-13,PASS
